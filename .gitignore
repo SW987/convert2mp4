@@ -1,0 +1,33 @@
+# Output files
+*.mp4
+
+# DVD folders
+VIDEO_TS/
+AUDIO_TS/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Temporary files
+filelist.txt
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
